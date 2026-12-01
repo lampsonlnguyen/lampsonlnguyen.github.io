@@ -1,7 +1,8 @@
 👋 Hi, I’m Lampson Nguyen.  
 👀 I’m interested in software engineering and programming  
-🌱 I’m currently learning embeded system programming  
+🌱 I’m currently learning embedded systems programming  
 💞️ I’m looking to collaborate on any projects that interest me  
+🔧 I’m currently building custom firmware and apps for the Shanling Q2 (Q2 Pod) and the Fosi Audio DAP Neo (NeoPod)
 :e-mail: Reach me at lampson.l.nguyen@gmail.com  
 
 :mortar_board: M.S Computer Science  
@@ -10,4 +11,4 @@
 :mortar_board: B.S Computer Engineering  
 :school: CSU Fullerton 
 
-:computer: https://lampsonnguyen.github.io
+:computer: https://lampsonlnguyen.github.io
