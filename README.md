@@ -14,3 +14,7 @@
 :school: CSU Fullerton 
 
 :computer: https://lampsonlnguyen.github.io
+
+## About this site
+
+Plain HTML, CSS and JavaScript with no build step. Edit `index.html`, `css/site.css` or `js/site.js` and push to `main` to publish. The music player at the top reads its apps from the Projects section, so adding an `<article class="app">` there adds it to both.
