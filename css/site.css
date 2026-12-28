@@ -16,7 +16,7 @@ a:hover{text-decoration-thickness:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* Hero */
-.hero{background:linear-gradient(90deg,var(--teal) 58%,#fff 58%)}
+.hero{overflow:clip;background:linear-gradient(90deg,var(--teal) 58%,#fff 58%)}
 .nav{display:flex;flex-wrap:wrap;gap:0 1.5rem;padding-block:1rem 2rem}
 .nav a{color:var(--ink);text-decoration:none;font-weight:550;padding-block:.6rem}
 .nav a:hover{text-decoration:underline}
@@ -102,7 +102,6 @@ footer :focus-visible{outline-color:#fff}
 @media (min-width:60rem){
   .hero-grid{display:grid;grid-template-columns:1fr 34%;gap:5rem}
   .intro{padding-bottom:4.5rem}
-  .hero{overflow:clip}
   .portrait{align-self:end;margin-right:calc((min(72rem,100vw - 2.5rem) - 100vw)/2)}
   .portrait img{width:min(33rem,100%);margin-left:auto}
   h1{font-size:clamp(4rem,7.4vw,6.4rem)}
