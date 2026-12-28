@@ -17,4 +17,4 @@
 
 ## About this site
 
-Plain HTML, CSS and JavaScript with no build step. Edit `index.html`, `css/site.css` or `js/site.js` and push to `main` to publish. The music player at the top reads its apps from the Projects section, so adding an `<article class="app">` there adds it to both.
+Plain HTML, CSS and JavaScript with no build step. Edit `index.html`, `css/site.css` or `js/site.js` and push to `main` to publish. The music player in the projects section reads its apps from the `applist` links beside it.

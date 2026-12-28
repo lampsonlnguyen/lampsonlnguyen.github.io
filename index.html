@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lampson Nguyen, software engineer</title>
-  <meta name="description" content="Lampson Nguyen is a software engineer in Southern California with 8+ years in aerospace and defense. He also builds firmware features, apps and emulators for handheld music players.">
+  <meta name="description" content="Lampson Nguyen is a principal software developer in Southern California with 8+ years in aerospace and defense, working across embedded systems, full-stack .NET and secure firmware.">
   <meta name="theme-color" content="#37b6ab">
   <link rel="canonical" href="https://lampsonlnguyen.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lampson Nguyen, software engineer">
-  <meta property="og:description" content="Mission-critical software for aerospace and defense, and apps for handheld music players.">
+  <meta property="og:description" content="Principal software developer. Embedded systems, full-stack .NET and secure firmware for aerospace and defense.">
   <meta property="og:url" content="https://lampsonlnguyen.github.io/">
   <meta property="og:image" content="https://lampsonlnguyen.github.io/img/share.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -24,136 +24,49 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero">
-  <nav class="nav wrap" aria-label="Main">
-    <a href="#projects">Projects</a>
-    <a href="#career">Career</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
   <div class="hero-grid wrap">
     <div class="intro">
+      <nav class="nav" aria-label="Main">
+        <a href="#career">Career</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
       <h1>Lampson Nguyen</h1>
-      <p class="lead">I write software that sits close to the hardware. At work that means mission planning and navigation systems for aerospace and defense. At home it means apps, emulators and firmware features for pocket music players.</p>
+      <p class="lead"><strong>Principal software developer with 8+ years in aerospace and defense.</strong> I build mission planning, navigation and secure firmware systems, and I’m as comfortable in embedded Ada as in full-stack .NET.</p>
       <p class="actions">
         <a class="button" href="LampsonNguyenResume.pdf">Download résumé (PDF)</a>
-        <a class="button plain" href="#contact">Get in touch</a>
+        <a class="button plain" href="#contact">Contact me</a>
       </p>
+      <p class="place">Southern California</p>
     </div>
-
-    <div class="player" id="player" hidden>
-      <div class="body" role="group" aria-label="Music player showing Lampson's apps. Use the left and right arrow keys to browse.">
-        <div class="screen"><img id="shot" src="img/apps/fishing.webp" width="375" height="320" alt=""></div>
-        <div class="wheel" id="wheel">
-          <span class="grip" id="grip" aria-hidden="true"></span>
-          <button class="key prev" id="prev" type="button" aria-label="Previous app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12l-8-6zM21 6v12l-8-6z"/></svg></button>
-          <button class="key next" id="next" type="button" aria-label="Next app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12l8-6zM3 6v12l8-6z"/></svg></button>
-          <a class="centre" id="open" href="#projects"><span class="sr" id="openlabel">Open on GitHub</span></a>
-        </div>
-      </div>
-      <div class="caption">
-        <p aria-live="polite"><strong id="appname"></strong> <span id="appline"></span></p>
-        <p class="hint">Turn the wheel to browse my apps. Press the center to open one on GitHub.</p>
-      </div>
-    </div>
+    <div class="portrait"><img src="img/profile.webp" width="612" height="612" alt="Portrait of Lampson Nguyen"></div>
   </div>
 </header>
 
 <main id="main">
 
-<section id="projects" class="wrap">
-  <h2>Apps for the Shanling Q2</h2>
-  <p class="intro-text">The Q2 is a music player with a click wheel, a 375 by 320 pixel screen and 128 MB of memory. These run on <a href="https://github.com/DiamondBond/q2-pod">Q2 Pod</a>, its community firmware, and the code for each is on GitHub.</p>
-
-  <div class="apps">
-    <article class="app" data-line="A fishing game you play by turning the wheel like a reel.">
-      <img src="img/apps/fishing.webp" width="375" height="320" alt="Q2 Fishing title screen: an angler on a dock at sunset">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-fish">Q2 Fishing</a></h3>
-        <p>A pixel-art fishing game written in C. You spot a shadow, wait out the nibbles, then turn the click wheel like a reel to land the catch. There are five locations and a Fishpedia to fill.</p>
-      </div>
+<section class="wrap">
+  <h2>What I do well</h2>
+  <div class="three">
+    <article>
+      <h3>Software close to the hardware</h3>
+      <p>Embedded Ada on a real-time operating system, GPS and avionics interfaces over MIL-STD-1553 and ARINC-429, and binary formats that have to be right to the byte.</p>
     </article>
-
-    <article class="app" data-line="An ebook reader with multilingual text.">
-      <img src="img/apps/books.webp" width="375" height="320" alt="A page of justified Vietnamese text in the Books app" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-books">Books</a></h3>
-        <p>An EPUB reader that ports the CrossPoint Reader engine from ESP32 e-ink devices to the Q2’s MIPS Linux. It is built around faithful layout, multilingual text and low memory use.</p>
-      </div>
+    <article>
+      <h3>Full-stack systems</h3>
+      <p>Mission planning and flight-data software in C# and ASP.NET Core, from SQL Server and backend services to the screens that pilots and analysts use.</p>
     </article>
-
-    <article class="app" data-line="An ambient instrument with granular synthesis.">
-      <img src="img/apps/ambient.webp" width="375" height="320" alt="Ambient’s sound controls over a mountain lake at night" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-ambient">Ambient</a></h3>
-        <p>A pocket instrument for evolving soundscapes, with granular synthesis, reverb, tape effects and live pads. Nine banks of controls, all reachable from the wheel.</p>
-      </div>
+    <article>
+      <h3>Secure, tested delivery</h3>
+      <p>Hardware security modules, encrypted firmware images, code coverage to government safety standards, and automated build, test and deployment pipelines.</p>
     </article>
-
-    <article class="app" data-line="Seventeen everyday tools, from a metronome to Ohm’s law.">
-      <img src="img/apps/utilities.webp" width="375" height="320" alt="The Pomodoro timer paused at 17:42" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-utilities">Utilities</a></h3>
-        <p>Seventeen full-screen tools, including a calendar, weather, metronome, ringtone editor and binary calculator. It follows the player’s language in 33 languages besides English.</p>
-      </div>
-    </article>
-
-    <article class="app" data-line="One launcher for ten emulators.">
-      <img src="img/apps/emuhub.webp" width="375" height="320" alt="Emu-Hub’s downloads list with emulators to install" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-emuhub">Emu-Hub</a></h3>
-        <p>A launcher that installs, updates and starts emulators from one place. I also build or port most of the emulators in it, including <a href="https://github.com/lampsonlnguyen/q2-n64">Nintendo 64</a>, <a href="https://github.com/lampsonlnguyen/q2-pico8">PICO-8</a>, <a href="https://github.com/lampsonlnguyen/q2-atari2600">Atari 2600</a> and <a href="https://github.com/lampsonlnguyen/q2-playdate">Playdate</a>.</p>
-      </div>
-    </article>
-
-    <article class="app" data-line="Sixteen games in one app.">
-      <img src="img/apps/arcade.webp" width="375" height="320" alt="8-Ball Pool, lining up the break shot" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-arcade">Arcade</a></h3>
-        <p>Sixteen games in a single executable, from Solitaire and Sudoku to 8-Ball Pool, drawn straight to the framebuffer and controlled with the wheel.</p>
-      </div>
-    </article>
-
-    <article class="app" data-line="Fonts, wallpapers and startup screens for the player.">
-      <img src="img/apps/toolbox.webp" width="375" height="320" alt="Toolbox’s main menu" loading="lazy">
-      <div>
-        <h3><a href="https://github.com/lampsonlnguyen/q2-toolbox">Toolbox</a></h3>
-        <p>A customization app written in Go. It changes system fonts, wallpapers, the lock screen, Now Playing and the startup animation.</p>
-      </div>
-    </article>
-  </div>
-
-  <p class="more">There are more, including <a href="https://github.com/lampsonlnguyen/q2-plex">Plex Music</a> and <a href="https://github.com/lampsonlnguyen/q2-youtube">YouTube</a> clients. <a href="https://github.com/lampsonlnguyen?tab=repositories">See every repository on GitHub</a>.</p>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>Firmware and tools</h2>
-    <div class="three">
-      <article>
-        <h3><a href="https://github.com/DiamondBond/q2-pod/pulls?q=is%3Apr+is%3Amerged+author%3Alampsonlnguyen">Q2 Pod firmware</a></h3>
-        <p>Merged contributions to the firmware itself: Vietnamese text in file names and lyrics, sorting for Chinese, Japanese and Korean titles, and startup animations that play at their own frame rate.</p>
-      </article>
-      <article>
-        <h3><a href="https://lampsonlnguyen.github.io/q2-emulation/">Q2 Emulator</a></h3>
-        <p>Boots Q2 firmware on a computer, so changes can be tested without flashing a player. It runs as a Windows app or in the browser, where a WebAssembly engine runs it at normal speed.</p>
-      </article>
-      <article>
-        <h3><a href="https://github.com/lampsonlnguyen/NeoPod-CFW">NeoPod</a></h3>
-        <p>Open-source firmware for the Fosi Audio DAP Neo. I added track details on the lock screen, a boot-logo fade and triple-click to skip back, and fixed FLAC files being misread as MP3. Fosi Audio selected NeoPod for its Firmware Challenge showcase on January 16, 2027.</p>
-      </article>
-    </div>
   </div>
 </section>
 
-<section id="career" class="wrap">
-  <div class="career-head">
-    <div>
-      <h2>Career</h2>
+<section id="career" class="band"><div class="wrap">
+  <h2>Career</h2>
       <p class="intro-text">Eight-plus years of mission-critical software in aerospace and defense, from embedded Ada on a real-time operating system to full-stack .NET.</p>
-    </div>
-    <img src="img/profile.webp" width="612" height="612" alt="Portrait of Lampson Nguyen" loading="lazy">
-  </div>
 
   <ol class="jobs">
     <li>
@@ -163,6 +76,7 @@
         <p class="where">Northrop Grumman, defense systems</p>
         <ul>
           <li>Develop mission planning software in C# on .NET Framework and ASP.NET Core.</li>
+          <li>Design and deploy .NET Core web servers, tuning backend services for scale and performance.</li>
           <li>Integrate hardware security modules through PKCS#11 for cryptographic operations.</li>
           <li>Built a secure binary image builder, and a parser that extracts and validates encrypted firmware images.</li>
           <li>Build Jenkins and YAML pipelines for build, test and deployment, with automated suites in TestComplete.</li>
@@ -189,6 +103,7 @@
         <p class="where">NAVAIR, airborne electronic attack mission planning lab</p>
         <ul>
           <li>Built a multi-threaded C# decoder that turns aircraft post-flight data into a SQL database for Navy pilots and analysts.</li>
+          <li>Designed flight-data interfaces and optimized SQL Server stored procedures.</li>
           <li>Moved legacy Visual Basic and C++ systems to C# with MVVM.</li>
           <li>Served as Scrum Master and team deputy.</li>
         </ul>
@@ -206,10 +121,9 @@
       <li><p class="when">2015 to 2016</p><div><h3>Software Engineer Mentor</h3><p class="where">California State University, Fullerton</p><p>Taught engineering to middle school students in <a href="https://csufentrepreneurship.com/cal-state-fullerton-helps-teach-kids-entrepreneurship-and-stem/">an after-school STEM program</a>.</p></div></li>
     </ol>
   </details>
-</section>
+</div></section>
 
-<section id="skills" class="band">
-  <div class="wrap">
+<section id="skills" class="wrap">
     <h2>Skills</h2>
     <dl class="skills">
       <div><dt>Languages</dt><dd>C#, C, C++, Ada, Python, Java, JavaScript, SQL, MATLAB, R, Bash, PowerShell, VHDL, Verilog</dd></div>
@@ -219,10 +133,73 @@
       <div><dt>Testing and delivery</dt><dd>Jenkins, Bamboo, Git, NUnit, TestComplete, VectorCAST, NCover, Jira, Confluence</dd></div>
       <div><dt>Machine learning</dt><dd>TensorFlow, Keras, scikit-learn, reinforcement learning, image classification</dd></div>
     </dl>
+</section>
+
+<section id="projects" class="show">
+  <div class="wrap show-grid">
+    <div>
+      <h2>What I build on my own time</h2>
+      <p class="intro-text">I develop for a pocket music player that runs Linux on a MIPS chip with 128 MB of memory, and have released more than 25 apps, games and emulators for it. That means interface design, cross-compiling, performance tuning, testing, releases and answering users.</p>
+      <ul class="applist">
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-fish" data-src="img/apps/fishing.webp" data-alt="Q2 Fishing title screen: an angler on a dock at sunset" data-line="A pixel-art fishing game, reeled in with the wheel.">Q2 Fishing</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-books" data-src="img/apps/books.webp" data-alt="A page of justified Vietnamese text" data-line="An ebook reader with multilingual text.">Books</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-ambient" data-src="img/apps/ambient.webp" data-alt="Sound controls over a mountain lake at night" data-line="An ambient instrument with granular synthesis.">Ambient</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-utilities" data-src="img/apps/utilities.webp" data-alt="A Pomodoro timer paused at 17:42" data-line="Seventeen everyday tools in one app.">Utilities</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-emuhub" data-src="img/apps/emuhub.webp" data-alt="A list of emulators to install" data-line="A launcher that installs and updates emulators.">Emu-Hub</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-arcade" data-src="img/apps/arcade.webp" data-alt="8-Ball Pool, lining up the break shot" data-line="Sixteen games in one app.">Arcade</a></li>
+        <li><a class="app" href="https://github.com/lampsonlnguyen/q2-toolbox" data-src="img/apps/toolbox.webp" data-alt="A menu of customization options" data-line="Fonts, wallpapers and startup screens.">Toolbox</a></li>
+      </ul>
+    </div>
+    <div class="player" id="player" hidden>
+      <div class="body" role="group" aria-label="Music player showing apps by Lampson. Use the left and right arrow keys to browse.">
+        <div class="screen"><img id="shot" src="img/apps/fishing.webp" width="375" height="320" alt=""></div>
+        <div class="wheel" id="wheel">
+          <span class="grip" id="grip" aria-hidden="true"></span>
+          <button class="key prev" id="prev" type="button" aria-label="Previous app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12l-8-6zM21 6v12l-8-6z"/></svg></button>
+          <button class="key next" id="next" type="button" aria-label="Next app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12l8-6zM3 6v12l8-6z"/></svg></button>
+          <a class="centre" id="open" href="#projects"><span class="sr" id="openlabel">Open on GitHub</span></a>
+        </div>
+      </div>
+      <div class="caption">
+        <p aria-live="polite"><strong id="appname"></strong> <span id="appline"></span></p>
+        <p class="hint">Turn the wheel to browse. Press the center to see the code.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="wrap two">
+<section class="wrap">
+  <h2>Selected projects</h2>
+  <div class="three">
+    <article>
+      <h3><a href="https://lampsonlnguyen.github.io/q2-emulation/">Device emulator in the browser</a></h3>
+      <p>Boots a music player’s real firmware on a web page with a WebAssembly engine, so changes can be tested without flashing hardware.</p>
+    </article>
+    <article>
+      <h3><a href="https://github.com/lampsonlnguyen/q2-n64">Nintendo 64 emulator port</a></h3>
+      <p>Brings an emulator core written for the PSP to a handheld with no 3D GPU, using a dynamic recompiler and a software rasterizer.</p>
+    </article>
+    <article>
+      <h3><a href="https://github.com/DiamondBond/q2-pod/pulls?q=is%3Apr+is%3Amerged+author%3Alampsonlnguyen">Open-source firmware</a></h3>
+      <p>Merged contributions to community firmware, including Vietnamese text support, sorting for Chinese, Japanese and Korean titles, and smoother startup animations.</p>
+    </article>
+    <article>
+      <h3><a href="https://github.com/lampsonlnguyen/NeoPod-CFW">NeoPod</a></h3>
+      <p>Contributor to open-source firmware for the Fosi Audio DAP Neo, which Fosi Audio selected for its Firmware Challenge showcase on January 16, 2027.</p>
+    </article>
+    <article>
+      <h3><a href="https://github.com/lampsonlnguyen/MarioRL">Reinforcement learning</a></h3>
+      <p>Trained a computer to play Super Mario Bros. on its own.</p>
+    </article>
+    <article>
+      <h3><a href="https://youtu.be/orsjwo5m120">Clothes-folding machine</a></h3>
+      <p>My senior project: a working machine built with an Arduino and servo motors.</p>
+    </article>
+  </div>
+  <p class="more"><a href="https://github.com/lampsonlnguyen?tab=repositories">See everything on GitHub</a></p>
+</section>
+
+<section class="band"><div class="wrap two">
   <div>
     <h2>Education</h2>
     <h3>MS, Computer Science</h3>
@@ -241,25 +218,14 @@
       <li><a href="https://csufentrepreneurship.com/outcomes-of-nsf-1million-grant-known-as-stem-inc/">STEM Mentor Award</a>, Cal State Fullerton</li>
     </ul>
   </div>
-  <div>
-    <h2>Older projects</h2>
-    <ul class="plain-list">
-      <li><a href="https://github.com/lampsonlnguyen/MarioRL">Super Mario Bros. played by reinforcement learning</a></li>
-      <li><a href="https://youtu.be/orsjwo5m120">Clothes-folding machine</a>, built with Arduino and servos</li>
-      <li><a href="https://github.com/AngryAlexCSUCI/AngryAlexDevelopment">Angry Alex</a>, a top-down shooter in Unity</li>
-      <li><a href="https://www.academia.edu/42914078/Pattern_Recognition_Final_Report">Image classifier</a> in MATLAB</li>
-      <li><a href="https://github.com/lampsonlnguyen/TextScraper">Text scraper</a> in Java, for training a language model</li>
-      <li><a href="https://quinntheplanner.github.io/">Portfolio site</a> for an event planner</li>
-    </ul>
-  </div>
-</section>
+</div></section>
 </main>
 
 <footer id="contact">
   <div class="wrap contact">
     <div>
       <h2>Get in touch</h2>
-      <p>Write to me about work, firmware or an app you’d like to see on a tiny screen.</p>
+      <p>Have a role or a project in mind? Send me a message and I’ll reply by email.</p>
       <p class="links">
         <a href="mailto:lampson.l.nguyen@gmail.com">lampson.l.nguyen@gmail.com</a>
         <a href="tel:+18054026754">(805) 402-6754</a>

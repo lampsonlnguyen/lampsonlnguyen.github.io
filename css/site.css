@@ -16,11 +16,11 @@ a:hover{text-decoration-thickness:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 /* Hero */
-.hero{background:var(--teal);padding-bottom:3.5rem}
-.nav{display:flex;flex-wrap:wrap;gap:0 1.5rem;padding-block:1rem}
+.hero{background:linear-gradient(90deg,var(--teal) 58%,#fff 58%)}
+.nav{display:flex;flex-wrap:wrap;gap:0 1.5rem;padding-block:1rem 2rem}
 .nav a{color:var(--ink);text-decoration:none;font-weight:550;padding-block:.6rem}
 .nav a:hover{text-decoration:underline}
-.hero-grid{display:grid;gap:3rem;padding-top:1.5rem}
+.place{margin-top:1.25rem;font-weight:550}
 h1{font-size:clamp(3rem,13.5vw,7rem);line-height:.92;font-weight:800;font-stretch:125%;letter-spacing:-.045em;margin-left:-.04em}
 .lead{font-size:1.2rem;line-height:1.5;margin-top:1.5rem;max-width:34rem}
 .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
@@ -49,19 +49,21 @@ h1{font-size:clamp(3rem,13.5vw,7rem);line-height:.92;font-weight:800;font-stretc
 .caption strong{display:block;font-size:1.2rem}
 .hint{font-size:.95rem;margin-top:.5rem}
 
+/* Side projects */
+.show{background:var(--teal)}
+.show a:not(.centre){color:var(--ink)}
+.show-grid{display:grid;gap:3rem}
+.applist{list-style:none;padding:0;margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-weight:600}
+.applist a{display:inline-block;padding-block:.45rem}
+
 /* Sections */
 main>section{padding-block:4rem}
 .band{background:var(--mist)}
 .intro-text{max-width:42rem;margin-top:1rem;font-size:1.125rem}
-.apps{margin-top:2.5rem;display:grid;gap:2.5rem 3rem}
-.app{display:grid;gap:1rem}
-.app img{width:100%;max-width:23.5rem;border-radius:1.1rem;border:1px solid var(--line)}
-.app p,.three p{margin-top:.4rem;max-width:36rem}
+.three p{margin-top:.4rem;max-width:36rem}
 .more{margin-top:2.5rem}
 .three,.two{display:grid;gap:2.25rem}
 .three{margin-top:2rem}
-.career-head{display:grid;gap:1.5rem}
-.career-head img{width:11rem}
 .jobs{list-style:none;padding:0;margin-top:2.5rem;display:grid;gap:2.25rem}
 .jobs>li{border-top:1px solid var(--line);padding-top:1.25rem}
 .when{font-weight:600}
@@ -96,20 +98,25 @@ form .button{justify-self:start;background:var(--teal);border-color:var(--teal);
 form .button:hover{background:#5accc2;border-color:#5accc2}
 form .button:disabled{opacity:.6;cursor:default}
 
+@media (max-width:59.99rem){
+  .hero{background:var(--teal)}
+  .portrait{background:#fff;margin:2.5rem calc(50% - 50vw) 0}
+  .portrait img{width:min(24rem,92%);margin-left:auto}
+}
 @media (min-width:40rem){
-  .apps{grid-template-columns:1fr 1fr}
-  .skills,.two{grid-template-columns:1fr 1fr}
-  .career-head{grid-template-columns:1fr auto;align-items:end}
+  .skills,.two,.three{grid-template-columns:1fr 1fr}
   .jobs>li{display:grid;grid-template-columns:10rem 1fr;gap:1.5rem}
 }
 @media (min-width:60rem){
-  .hero-grid{grid-template-columns:1fr 22rem;align-items:center;gap:4rem}
+  .hero-grid{display:grid;grid-template-columns:1fr 34%;gap:5rem}
+  .intro{padding-bottom:4.5rem}
+  .hero{overflow:clip}
+  .portrait{align-self:end;margin-right:calc((min(72rem,100vw - 2.5rem) - 100vw)/2)}
+  .portrait img{width:min(33rem,100%);margin-left:auto}
+  h1{font-size:clamp(4rem,7.4vw,6.4rem)}
   main>section{padding-block:6rem}
-  .apps{grid-template-columns:repeat(3,1fr)}
-  .app:first-child{grid-column:1/-1;grid-template-columns:23.5rem 1fr;gap:3rem;align-items:center}
-  .app:first-child h3{font-size:1.75rem}
-  .app{align-content:start}
-  .three,.skills,.two{grid-template-columns:repeat(3,1fr);gap:3rem}
+  .three,.skills{grid-template-columns:repeat(3,1fr);gap:3rem}
+  .show-grid{grid-template-columns:1fr 22rem;align-items:center;gap:5rem}
   .contact{grid-template-columns:1fr 1fr;gap:5rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

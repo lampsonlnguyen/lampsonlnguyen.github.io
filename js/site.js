@@ -2,10 +2,9 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
 
-  // Player: its apps come from the Projects section, so there is one list to edit.
+  // Player: its apps come from the list beside it, so there is one list to edit.
   var apps = [].map.call(document.querySelectorAll('.app'), function (el) {
-    var link = el.querySelector('h3 a'), img = el.querySelector('img');
-    return { name: link.textContent, url: link.href, line: el.dataset.line, src: img.getAttribute('src'), alt: img.alt };
+    return { name: el.textContent, url: el.href, line: el.dataset.line, src: el.dataset.src, alt: el.dataset.alt };
   });
   var still = matchMedia('(prefers-reduced-motion: reduce)');
   var shot = $('shot'), wheel = $('wheel'), at = 0, turn = 0;
