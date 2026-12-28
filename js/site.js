@@ -82,23 +82,4 @@
   show(0);
   $('player').hidden = false;
   addEventListener('load', function () { apps.forEach(function (a) { new Image().src = a.src; }); });
-
-  // Contact form: sends in place. Without JavaScript it posts to Formspree's own page.
-  var form = $('form'), status = $('status');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var send = form.querySelector('button');
-    send.disabled = true;
-    status.textContent = 'Sending…';
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-      .then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        form.reset();
-        status.textContent = 'Message sent. I’ll reply by email.';
-      })
-      .catch(function () {
-        status.textContent = 'The message didn’t send. Email lampson.l.nguyen@gmail.com instead.';
-      })
-      .then(function () { send.disabled = false; });
-  });
 })();
